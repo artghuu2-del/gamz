@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0B1120" />
+  <circle cx="256" cy="256" r="196" fill="#E2E8F0" />
+  <circle cx="256" cy="256" r="180" fill="#0F172A" />
+  <!-- 3 TwisTD flavor wedges: Top-Left Red (Paprika), Top-Right Yellow (Fromage), Bottom Green (Barbecue) -->
+  <path d="M256 256 L256 80 A176 176 0 0 1 408.4 344 Z" fill="#FACC15" />
+  <path d="M256 256 L408.4 344 A176 176 0 0 1 103.6 344 Z" fill="#22C55E" />
+  <path d="M256 256 L103.6 344 A176 176 0 0 1 256 80 Z" fill="#EF4444" />
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#0F172A" stroke-width="10" />
+  <!-- Center bold T badge -->
+  <rect x="176" y="198" width="160" height="116" rx="28" fill="#FFFFFF" stroke="#0F172A" stroke-width="12" />
+  <text x="256" y="276" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="62" font-weight="900" fill="#0F172A">TwisTD</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Courier Dash",
+  "description": "Sprint, jump, and catch scattered QR pieces across the track to assemble and unlock your scannable QR code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
